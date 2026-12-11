@@ -1,0 +1,18 @@
+TOKO ONLINE JAJAN NUSANTARA - PHP + MySQL (cara XAMPP biasa)
+============================================================
+1. Buka XAMPP Control Panel > Start Apache dan MySQL.
+2. Copy folder "jajannusantara" ini ke  C:\xampp\htdocs\
+3. Buka  http://localhost/phpmyadmin  > New > nama database: db_jajannusantara
+   (collation utf8mb4_unicode_ci) > Create.
+4. Klik db_jajannusantara > tab Import > pilih  database\database_jajannusantara.sql > Go.
+   (Kalau langkah 3-4 dilewati, tabel dibuat otomatis saat website pertama dibuka.)
+5. Buka  http://localhost/jajannusantara/
+
+1 toko (Jajan Nusantara). Pengguna: Admin (mengelola toko) dan Pembeli.
+Jenis akun pembeli: Konsumen (B2C) dan Bisnis (B2B, harga grosir 15%, minimal belanja Rp300.000).
+Semua data tersimpan di database MySQL dan folder uploads/.
+
+Akun:  admin@jajan.id / admin123
+       pembeli@jajan.id / pembeli123   (B2C)
+       bisnis@jajan.id / bisnis123     (B2B)
+Koneksi database + nama toko ada di config.php.
